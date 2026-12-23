@@ -7,6 +7,6 @@
     "buzzer": "D5 (GPIO 14)"
   },
   "endpoint": "https://fire-alarm-dashboard-seven.vercel.app/api/events",
-  "api_key": "REPLACE_WITH_DEVICE_API_KEY",
+  "api_key": "",
   "heartbeat_ms": 30000
 }
