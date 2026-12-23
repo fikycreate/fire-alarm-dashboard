@@ -6,7 +6,7 @@
     "sensor_out": "D2 (GPIO 4)",
     "buzzer": "D5 (GPIO 14)"
   },
-  "endpoint": "https://YOUR-PROJECT.vercel.app/api/events",
+  "endpoint": "https://fire-alarm-dashboard-seven.vercel.app/api/events",
   "api_key": "REPLACE_WITH_DEVICE_API_KEY",
   "heartbeat_ms": 30000
 }
