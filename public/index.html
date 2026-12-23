@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fire Alarm Event Dashboard</title>
+  <link rel="stylesheet" href="assets/css/dashboard.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <h1>Fire Alarm Event Dashboard</h1>
+        <p class="subtitle">Monitoring event-based ESP8266 / ESP32 + FC-51 IR</p>
+      </div>
+      <div class="meta">
+        <span id="deviceBadge" class="badge">nodemcu_v3_com5</span>
+        <span id="syncStatus" class="sync">Menunggu data...</span>
+      </div>
+    </header>
+
+    <section class="status-banner safe" id="statusBanner">
+      <div>
+        <div class="label">STATUS TERKINI</div>
+        <div class="status-text" id="statusText">AMAN</div>
+      </div>
+      <div class="status-meta">
+        <div>Kode: <strong id="codeValue">1</strong> | OUT: <strong id="outValue">1</strong></div>
+        <div>Buzzer: <strong id="buzzerValue">MATI</strong></div>
+        <div>Update: <strong id="lastUpdate">-</strong></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <span class="card-label">Total Bahaya</span>
+        <strong class="card-value" id="alertCount">0</strong>
+      </article>
+      <article class="card">
+        <span class="card-label">Akumulasi Bahaya</span>
+        <strong class="card-value" id="totalAlertS">0.00 s</strong>
+      </article>
+      <article class="card">
+        <span class="card-label">Durasi Fase Lalu</span>
+        <strong class="card-value" id="prevDurationS">0.00 s</strong>
+      </article>
+      <article class="card">
+        <span class="card-label">Event Tercatat</span>
+        <strong class="card-value" id="eventNumber">0</strong>
+      </article>
+    </section>
+
+    <section class="card table-card">
+      <div class="table-header">
+        <h2>Riwayat Event</h2>
+        <button id="refreshBtn" type="button">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Event</th>
+              <th>Tipe</th>
+              <th>Status</th>
+              <th>Durasi Lalu</th>
+              <th>Buzzer</th>
+              <th>Waktu Terima</th>
+            </tr>
+          </thead>
+          <tbody id="eventsBody">
+            <tr><td colspan="6" class="empty">Belum ada event</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/event-parser.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

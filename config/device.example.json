@@ -1,0 +1,12 @@
+{
+  "device_id": "nodemcu_v3_com5",
+  "board": "ESP8266 NodeMCU V3",
+  "sensor": "FC-51 IR",
+  "pins": {
+    "sensor_out": "D2 (GPIO 4)",
+    "buzzer": "D5 (GPIO 14)"
+  },
+  "endpoint": "https://YOUR-PROJECT.vercel.app/api/events",
+  "api_key": "REPLACE_WITH_DEVICE_API_KEY",
+  "heartbeat_ms": 30000
+}
